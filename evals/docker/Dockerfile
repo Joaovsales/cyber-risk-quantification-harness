@@ -2,7 +2,7 @@
 # grants Bash unless it can confine the shell; on Linux that is bubblewrap plus socat, and native
 # Windows has no backend at all. See evals/docker/README.md.
 # The digest is what builds; the tag beside it is what Dependabot follows (node:22-bookworm-slim).
-FROM node:22-bookworm-slim@sha256:e9f565d32859f0cbfb52125eafe8be39390f24dac302dc3cdf566e8ba3ab21ee
+FROM node:25-bookworm-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370
 
 ARG CLAUDE_CODE_VERSION=2.1.308
 
